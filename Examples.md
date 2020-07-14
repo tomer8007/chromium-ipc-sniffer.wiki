@@ -5,7 +5,7 @@ Mojo's Invitations mechanism in action, setting up the mojo channel in the new p
 
 ![](https://github.com/tomer8007/chromium-ipc-sniffer/blob/master/screenshots/creating_new_tab.png)
 ## Playing DRM-protected media (e.g Spotify, Netflix, ...)
-The renderer sends encrypted audio to the Content Decryption Module (CDM) process, gets back decrypted audio, and then sends it to the Audio Process for playback.
+The renderer sends encrypted audio to the Content Decryption Module (CDM) process, gets back decrypted audio, and then sends it to the Audio Service for playback.
 
 The audio itself is passed over a mojo data pipe (shared memory).
 
