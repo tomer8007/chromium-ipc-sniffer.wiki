@@ -1,14 +1,14 @@
 Here are some examples of traffic you can see while performing different operations in the browser. 
 
-## Creating new tab
-Mojo's [Invitations mechanism](https://chromium.googlesource.com/chromium/src/+/master/mojo/public/cpp/system/README.md#Invitations) in action, setting up the mojo channel in the new process.
-
-![](https://github.com/tomer8007/chromium-ipc-sniffer/blob/master/screenshots/creating_new_tab.png)
-
 ## Browsing to https://mybatterystatus.com
 The renderer calls the browser's [QueryNextStatus](https://source.chromium.org/chromium/chromium/src/+/faf34a95a93ff46eb36000dab45cf66e58048b0f:services/device/public/mojom/battery_monitor.mojom;l=14) to get the current battery charging level and gets back the response.
 
 ![](https://github.com/tomer8007/chromium-ipc-sniffer/blob/master/screenshots/querying_battery_status.png)
+
+## Creating new tab
+Mojo's [Invitations mechanism](https://chromium.googlesource.com/chromium/src/+/master/mojo/public/cpp/system/README.md#Invitations) in action, setting up the mojo channel in the new process.
+
+![](https://github.com/tomer8007/chromium-ipc-sniffer/blob/master/screenshots/creating_new_tab.png)
 
 ## Playing DRM-protected media (e.g Spotify, Netflix, ...)
 The renderer sends encrypted audio to the Content Decryption Module (CDM) process, gets back decrypted audio, and then sends it to the Audio Service for playback.
