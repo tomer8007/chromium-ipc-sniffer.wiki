@@ -3,6 +3,8 @@ Here are some examples of traffic you can see while performing different operati
 ## Browsing to https://mybatterystatus.com
 The renderer calls the browser's [QueryNextStatus](https://source.chromium.org/chromium/chromium/src/+/faf34a95a93ff46eb36000dab45cf66e58048b0f:services/device/public/mojom/battery_monitor.mojom;l=14) to get the current battery charging level and gets back the response.
 
+The process is also further shown in [Google's video](https://www.youtube.com/watch?v=o-nR7enXzII).
+
 ![](https://github.com/tomer8007/chromium-ipc-sniffer/blob/master/screenshots/querying_battery_status.png)
 
 ## Creating new tab
