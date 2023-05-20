@@ -22,3 +22,11 @@ The audio itself is passed over a mojo data pipe (shared memory).
 Some components in Chrome still use the old IPC, such as Extensions and GPU process.
 
 ![](https://github.com/tomer8007/chromium-ipc-sniffer/blob/master/screenshots/legacy_ipc.png)
+
+## IPCZ
+Starting from major 112, Chrome uses the [ipcz](https://chromium.googlesource.com/chromium/src/third_party/ipcz/) library by default instead of Mojo Core. 
+
+This protocol contains a bunch of new messages, and most of the method calls will actually be in shared memory.
+
+![ipcz_screenshot_2](https://github.com/tomer8007/chromium-ipc-sniffer/assets/11458759/704073c9-71f8-4b14-8614-cf31cd18c067)
+
